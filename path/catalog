@@ -7,7 +7,7 @@
    "name": "Eseménybusz",
    "desc": "Alap: a többi ide csatlakozik.",
    "size": 1688,
-   "sha": "caf20359a4ea7e7504d0dda1ee0d43ccb19b7f5b9ec79e5d6793f368d65358f9",
+   "sha": "",
    "needs": [],
    "lvl": 1,
    "kind": "alap",
@@ -23,7 +23,7 @@
    "name": "Kit",
    "desc": "Segédek és tiszta lebontás.",
    "size": 3667,
-   "sha": "eadded1e427b51e709334554f44a7235c3e9ecdf959ad870ae9e7fbd7fe3f1cb",
+   "sha": "",
    "needs": [
     "e01"
    ],
@@ -41,7 +41,7 @@
    "name": "REG + Ctrl+K",
    "desc": "Egyetlen műveletregiszter.",
    "size": 9790,
-   "sha": "3b08cdf6e16956db9132eae811f25e36e5ec5926c7e7d5f4b97776a5e10f953c",
+   "sha": "",
    "needs": [
     "k01",
     "e01"
@@ -60,7 +60,7 @@
    "name": "Monolit tokenek",
    "desc": "Sötét, középre rendezett + és az 01 stílusa.",
    "size": 5081,
-   "sha": "58a423c9c357a0bd2cb1ca0a74e93415653a572f5a590599a373c31ca5431b4a",
+   "sha": "",
    "needs": [
     "e01",
     "k01"
@@ -79,7 +79,7 @@
    "name": "Kártya kézben",
    "desc": "⋯ menü: Copy, Edit, Zoom, Close.",
    "size": 3604,
-   "sha": "4c9e893e89bfce84802b66da997abdb5a0c4c230c830d88f030d6815eb1d1a2b",
+   "sha": "",
    "needs": [
     "e01",
     "k01",
@@ -99,7 +99,7 @@
    "name": "Kategóriasor",
    "desc": "Szűrés kategóriák szerint.",
    "size": 1515,
-   "sha": "3b486dfd0e5ea3aff75ab02c8f38129aec69c552203479248b4f63a4a7b214a8",
+   "sha": "",
    "needs": [
     "e01",
     "k01",
@@ -119,7 +119,7 @@
    "name": "Bal segéd",
    "desc": "A REG műveletei egy helyen.",
    "size": 1005,
-   "sha": "cdff40dac5886e4d8b57cf7103c707de4a0ac452e49b92eae7d5afdfbb915c49",
+   "sha": "",
    "needs": [
     "e01",
     "k01",
@@ -139,7 +139,7 @@
    "name": "01 · Indulás",
    "desc": "Minden egyben: +, kártyák, menü, kategóriák, tippek.",
    "size": 2985,
-   "sha": "609c8a2bee1f68e96b05bec1ba1f3883475654ec08465cddd071201d903fb165",
+   "sha": "",
    "needs": [
     "e01",
     "k01",
